@@ -3,17 +3,17 @@ shinyServer(function(input, output, session) {
   footer_server('psrcfooter')
   
   leftpanel_server('rgcleftpanel',
-                   contact_name = "Nancy Ferber, AICP",
-                   contact_phone = "206-464-6179",
-                   contact_email = "nferber@psrc.org",
-                   contact_title = "Senior Planner",
+                   contact_name = "Laura Benjamin-LaPitz",
+                   contact_phone = "206-464-6171",
+                   contact_email = "lbenjamin-lapitz@psrc.org",
+                   contact_title = "Program Manager",
                    photo_filename = "redmondconnector.jpeg")
 
   leftpanel_server('micleftpanel',
-                   contact_name = "Nancy Ferber, AICP",
-                   contact_phone = "206-464-6179",
-                   contact_email = "nferber@psrc.org",
-                   contact_title = "Senior Planner",
+                   contact_name = "Laura Benjamin-LaPitz",
+                   contact_phone = "206-464-6171",
+                   contact_email = "lbenjamin-lapitz@psrc.org",
+                   contact_title = "Program Manager",
                    photo_filename = "portoftacomaindustrialland.jpg")
     
   banner_server('rgcBanner', 

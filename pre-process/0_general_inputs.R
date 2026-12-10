@@ -13,7 +13,7 @@ ofm_intercensal_year <- 2024
 parcel_postcensal_year <- 2023
 parcel_intercensal_year <- 2018
 
-rgc_title <- "Regional Growth Center (3/26/2026)"
+rgc_title <- "Regional Growth Center (12/10/2026)"
 mic_title <- "MIC (7/10/2026)"
 
 wgs84 <- 4326

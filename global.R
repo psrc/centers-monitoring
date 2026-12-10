@@ -43,7 +43,7 @@ year_ord <- c("2025","2024","2023","2022","2021", "2020", "2019", "2018", "2017"
 gtfs_year <- "2026"
 gtfs_service <- "Fall"
 
-rgc_title <- "Regional Growth Center (3/26/2026)"
+rgc_title <- "Regional Growth Center (12/10/2026)"
 mic_title <- "MIC (7/10/2026)"
 
 # Run Modules files -------------------------------------------------------
